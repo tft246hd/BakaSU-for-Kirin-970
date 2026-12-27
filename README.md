@@ -21,7 +21,6 @@ Other Kirin 970 models on an EMUI 9 base may work, but are untested. Stock firmw
   `CONFIG_HIVIEW_SELINUX`, `CONFIG_HUAWEI_SELINUX_DSM`, `CONFIG_HKIP_ATKINFO`,
   `CONFIG_HW_KERNEL_STP`, `CONFIG_INTEGRITY`, `CONFIG_DM_VERITY_AVB`, `CONFIG_DM_VERITY_HW_RETRY`),
   plus `MOD_DM_VERITY_BYPASS` in `drivers/md/dm-verity-target.c`
-- patches included
 - defconfig: `arch/arm64/configs/merge_kirin970_defconfig`
 - Built with `aarch64-linux-gnu-gcc 11.4.0` (Ubuntu 22.04)
 
