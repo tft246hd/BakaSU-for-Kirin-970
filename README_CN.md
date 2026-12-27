@@ -21,7 +21,6 @@
   `CONFIG_HUAWEI_SELINUX_DSM`、`CONFIG_HKIP_ATKINFO`、`CONFIG_HW_KERNEL_STP`、`CONFIG_INTEGRITY`、
   `CONFIG_DM_VERITY_AVB`、`CONFIG_DM_VERITY_HW_RETRY`，以及 `drivers/md/dm-verity-target.c` 的
   `MOD_DM_VERITY_BYPASS`
-- **不含 Android 16 兼容补丁**
 - defconfig：`arch/arm64/configs/merge_kirin970_defconfig`
 - 编译工具链：`aarch64-linux-gnu-gcc 11.4.0`（Ubuntu 22.04）
 
